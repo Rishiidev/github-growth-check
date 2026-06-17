@@ -1,0 +1,10 @@
+{
+  "name": "github-growth-check",
+  "description": "Know if your GitHub repo is growing — views, clones, referrers, stars, and one clear next action",
+  "version": "1.0.0",
+  "author": { "name": "Rishiidev" },
+  "homepage": "https://github.com/Rishiidev/github-growth-check",
+  "repository": "https://github.com/Rishiidev/github-growth-check",
+  "license": "MIT",
+  "skills": "./skills"
+}

@@ -1,0 +1,38 @@
+name: Feature Request
+description: Suggest an improvement to the growth-check skill
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement! The best requests include a concrete before/after.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's missing or wrong right now?
+      description: What does the skill do (or not do) that prompted this?
+      placeholder: "When I run 'check growth' on a repo with LinkedIn traffic, it doesn't give me a specific next action..."
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What should it do instead?
+      description: Describe the behaviour you want.
+      placeholder: "For LinkedIn referrers, it should suggest..."
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Before / After example
+      description: Show the current output vs what you'd want to see
+      placeholder: |
+        Before:
+        LinkedIn — 45 views — [no specific guidance]
+
+        After:
+        LinkedIn — 45 views — reshare the original post with updated stats, or post it to a relevant LinkedIn group
+    validations:
+      required: false

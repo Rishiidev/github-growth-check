@@ -1,0 +1,19 @@
+{
+  "name": "github-growth-check",
+  "owner": {
+    "name": "Rishiidev",
+    "url": "https://github.com/Rishiidev"
+  },
+  "metadata": {
+    "description": "Know if your GitHub repo is growing — views, clones, referrers, stars, and one clear next action",
+    "version": "1.0.0",
+    "repository": "https://github.com/Rishiidev/github-growth-check"
+  },
+  "plugins": [
+    {
+      "name": "github-growth-check",
+      "description": "Fetches GitHub's traffic API (views, clones, referrers, popular paths, stars) for any repo and produces a diagnostic brief — clone rate benchmarked per traffic source, week-over-week trend with data-lag correction, and one specific next action. Trigger by saying 'check growth' or 'growth check' from any GitHub repo directory. Works in Claude Code and Cowork.",
+      "source": "./"
+    }
+  ]
+}

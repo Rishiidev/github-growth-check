@@ -1,0 +1,41 @@
+name: Bug Report
+description: Something in the skill output is wrong or misleading
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please include the actual output you got and what you expected instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Paste the skill's output (or describe what it did)
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: What should the skill have said or done?
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Claude Code
+        - Cowork
+        - Claude.ai
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Repo context (optional)
+      description: Age, star count, top referrer — helps reproduce the issue
+    validations:
+      required: false
